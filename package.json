@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/next-dev.js dev",
+    "build": "node scripts/next-dev.js build",
     "start": "next start",
     "lint": "next lint",
     "db:generate": "prisma generate",
